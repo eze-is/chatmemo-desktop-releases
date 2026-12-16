@@ -1,0 +1,25 @@
+{
+  "version": "1.0.18",
+  "files": {
+    "chatmemo-1.0.18-arm64.dmg": {
+      "sha256": "249d48f706dea4d72b30743a8ff70d0c7c856dbd75dd88f5783759279f847fc3",
+      "size": 151660289
+    },
+    "chatmemo-1.0.18-arm64.zip": {
+      "sha256": "2c753f084909888dc11ee3e682bf82be9d0f2b77c81a8d484c60443b36042464",
+      "size": 145448101
+    },
+    "chatmemo-1.0.18-x64.dmg": {
+      "sha256": "b224df0fe1a9738e7bf19ff9d57fd0adf5edd2f236dbf28b625aa5057d87ac6b",
+      "size": 156720615
+    },
+    "chatmemo-1.0.18-x64.zip": {
+      "sha256": "2513671b71b6625c7f9483f43c977a113be3ac59666dd2ef365778c2ff3f6922",
+      "size": 150530388
+    },
+    "chatmemo-1.0.18-x64.exe": {
+      "sha256": "bc90542c186559482ce149dd852edf071f82e569bbcf8e5d2d072f186b6d57c9",
+      "size": 129714272
+    }
+  }
+}
